@@ -3,6 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <title>SCL90-Test - Last 页面</title>
+  <script>
+    // 弹窗要求用户输入密码
+    var password = prompt("请输入访问密码（请向商家获取）");
+    if (password !== "2025pay") {
+      document.body.innerHTML = "<h2>暂无权限，请联系商家获取密码</h2>";
+    }
+  </script>
 </head>
 <body>
   <h1>欢迎来到 Last 页面</h1>
